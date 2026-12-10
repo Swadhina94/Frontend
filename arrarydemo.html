@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.css">
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./arrarydemo.js" ></script>
+</head>
+<body onload="LoadMovies()" class="container-fluid">
+    <header class="d-flex justify-content-center p-2 bg-dark text-white">
+        <div>Admin - <span class="bi bi-film">Movies Dashboard</span></div>
+    </header>
+    <section class="w-25 mt-4">
+        <div>
+            <div class="input-group">
+            <input type="text" id="txtMovie" placeholder="New Movie Name " class="form-control">
+            <button class="btn btn-dark" onclick="AddMovie()">Add</button>
+            </div>
+        </div>
+
+        <div class="mt-3">
+            <div class="mt-2">
+                <button onclick="SortAsc()" class="btn btn-warning bi bi-sort-alpha-down"></button>
+                <button onclick="SortDesc()" class="btn btn-warning bi bi-sort-alpha-up"></button>
+            </div>
+            <select  class="form-select" id="lstMovies" size="4"></select>
+            <label id="lblCount" class="form-label fw-bold"></label>
+            <div class="mt-2">
+                <button onclick="EditClick()" class="btn btn-warning bi bi-pen-fill" data-bs-target="#edit" data-bs-toggle="modal">Edit</button>
+                <div class="modal fade" id="edit">
+                    <div class="modal-dialog modal-dialog-centered">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h2>Edit Movie</h2>
+
+                            </div>
+                            <div class="modal-body">
+                                <input type="text" id="txtEditMovie" class="form-control">
+
+                            </div>
+                            <div class="modal-footer">
+                                <button onclick="SaveClick()" data-bs-dismiss="modal" class="btn btn-success">Save</button>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+                <button onclick="DeleteMovie()" class="btn btn-outline-danger bi bi-trash">Delete</button>
+                <button onclick="ClearAll()" class="btn btn-warning bi bi-trash-fill">Clear All</button>
+            </div>    
+
+        </div>
+    </section>
+    
+</body>
+</html>
