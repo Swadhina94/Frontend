@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function bodyload() {
+            params = new URLSearchParams(location.search);
+            document.getElementById('product-name').textContent = params.get("name");
+            document.getElementById('product-price').textContent = params.get("price");
+            document.getElementById('product-rating').textContent = params.get("rating");
+            document.getElementById('product-brand').textContent = params.get("brand");
+        }
+    </script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        h1 {
+            text-align: center;
+        }
+        div {
+            max-width: 400px;
+            margin: 0 auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        dl {
+            display: grid;
+            grid-template-columns: 3fr 9fr;
+            gap: 10px;
+        }
+        dt{
+            background-color: black;
+            color: white;
+            margin-bottom: 10px;
+        }
+        dd {
+            background-color: rgba(86, 85, 85, 0.89);
+            color: white;
+            margin-bottom: 10px;
+        }
+        a {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+            text-decoration: none;
+            color: #007BFF;
+        }
+       
+    </style>    
+</head>
+<body onload="bodyload()">
+    <h1>Product Details</h1>
+    <div>
+        <dl>
+            <dt>Name:</dt>
+            <dd id="product-name"></dd>
+            <dt>Price:</dt>
+            <dd id="product-price"></dd>
+            <dt>Rating:</dt>
+            <dd id="product-rating"></dd>
+            <dt>Brand:</dt>
+            <dd id="product-brand"></dd>
+        </dl>
+    </div>
+    <a href="product.html">Back to Product Form</a>
+</body>
+</html>
