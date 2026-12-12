@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.css">
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.js"></script>
+
+    <script src="./src/dummy.js"></script>
+</head>
+<body class="bg-warning-subtle" onload="bodyload()">
+    <header class="d-flex flex-row justify-content-between px-4 py-2 bg-success">
+        <div class="fs-4 fw-bold bi bi-bag-heart-fill text-danger-emphasis"><span class="text-warning"> Shop Store</span></div>
+        <div><button class="bi btn btn-warning bi-cart4"></button></div>
+    </header>
+    
+    <section class=" mt-2 row container-fluid">
+       <nav class="col-2 overflow-auto bg-success-subtle " style="height: 500px; ">
+        <label class="form-lable fw-bold  p-2 text-white border rounded rounded-2 bg-info">Browse Categories</label>
+        <select class="form-select" onchange="LoadProductsByCategory()" size="25" id="lstCategories">
+
+        </select>
+
+       </nav>
+    <main class="col-10 d-flex flex-wrap overflow-auto " style="height: 500px;">
+        
+
+    </main>
+    </section>
+    
+</body>
+</html>
