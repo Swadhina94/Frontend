@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .form {
+            width: 200px;
+            border: 1px solid #ccc;
+            padding: 20px;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+       
+        label {
+            display: block;
+            margin-bottom: 5px;
+        }
+        input {
+            width: 100%;
+            padding: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+       
+        
+        
+    </style>
+    <script>
+        function bodyload() {
+            document.querySelector('img').src="../public/img/food.jpg";
+            document.querySelector("#name").value = "john";
+            document.querySelector("#age").value ="22";
+            document.querySelector("#city").value ="delhi";
+            document.querySelector("#btnsubmit").value = "Submit";
+
+        }
+        
+    </script>
+</head>
+<body onload="bodyload()">
+    <form class="form" > 
+        <div class="form-group">
+            <img border="1" style=" border-radius: 100px; width: 100px; height: 100px;">
+        </div>
+        <div class="form-group">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name">
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age">
+            <label for="city">City:</label>
+            <select id="city" name="city">
+                <option value="delhi">Delhi</option>
+                <option value="hyderabad">Hyderabad</option>
+                <option value="bhubaneswar">Bhubaneswar</option>
+            </select>
+        </div>  
+        <div class="form-group">
+            <button type="submit" id="btnsubmit" style="width: 100%; padding: 10px; border-radius: 4px;"></button>
+        </div>    
+
+    </form>
+        
+</body>
+</html>
