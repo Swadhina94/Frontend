@@ -1,0 +1,95 @@
+
+//Q1. create a function to print multiplication table for given number 
+<script>
+    var num= Number(prompt("Enter a number :- "))
+    function printTable(n){
+        if (n===11){
+            return "";
+        }
+        else{
+            return `${num} x ${n} = ${num*n} `+"<br>" + printTable(n+1)
+        }
+    }
+    document.write(printTable(1))
+
+</script>
+
+//Q2. Create a function to print the largest among 3 numbers
+<script>
+
+   function findLagest(a,b,c){
+    if (a>b && a>c){
+        document.write(`a=${a} is greater that b=${b} & c=${c}`)
+    }
+    else if(b>a && b>c){
+        document.write(`b=${b} is greater that a=${a} & c=${c}`)
+
+    }
+    else{
+        document.write(`c=${c} is greater that a=${a} & b=${b}`)
+    }  
+   }
+   findLagest(Number(prompt("Enter 1st value : ")),Number(prompt("Enter 2nd value : ")),Number(prompt("Enter 3rd value : ")))
+
+</script>
+
+//Q3.  Create a function to print the total count of chars in a string
+<script>
+
+    function PrintCount(string){
+        if (string===""){
+            return document.write("You not Enter your string")
+            
+        }else{
+            return document.write(`String length is ${string.trim().length}  chars`)
+
+        }
+    }
+    PrintCount(prompt("Enter string: "))
+
+</script>
+
+//Q4. Create a function to print total count of vowels in a string 
+<script>
+    function PrintVowelsCount(string,v=0){
+        if (string.length===0){
+            return  `Total number of vowels: ${v}`;
+        }
+        else{
+            for (var i in string){
+                if ("AEIOUaeiou".includes(string[i])){
+                    v++
+                }
+                return  PrintVowelsCount(string.slice(1), v);    
+            }
+        }
+    }
+    document.write(PrintVowelsCount(prompt("Enter string")))
+</script>
+
+//Q5. Create a function to reverse a string 
+    
+<script>
+    function  ReverseString(str) {
+        if (str===""){
+            return "";
+        }
+        else{
+            return ReverseString( str.slice(1)) + str[0];
+        }
+    }
+    document.write(ReverseString(prompt("Enter a string: ")))
+</script>
+
+//Q6.  Create a function to find factorial of given number by using for loop.
+<script>
+    function factorial(n,f=1){
+        for (var i=n ; i>=1 ;i-- ){
+            f=f*i;
+        }
+        return f;
+    }
+    document.write(factorial(Number(prompt("Enter a number "))))
+
+
+</script>
