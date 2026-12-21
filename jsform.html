@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function ApplyName(){
+            var name= document.getElementById("txtName").value;
+            var lblname =document.getElementById("lblName");
+            var firstCharCode = name.charCodeAt(0);
+            
+            if (name.length===0){
+                lblname.innerHTML="Enter Your Name".fontcolor("red")
+            }else{
+                if(firstCharCode>=65 && firstCharCode <=90){
+                    lblname.innerHTML=""
+
+                }else{
+                    lblname.innerHTML="First Character must be UpperCase".fontcolor("red")
+                }
+            }
+        }
+        function ApplyEmail(){
+            var mail =document.getElementById("txtEmail").value;
+            var lblEmail =document.getElementById("lblEmail");
+            if (mail.indexOf('@')===-1){
+                lblEmail.innerHTML="Invalid mail-@ must present".fontcolor("green")
+            }else{
+                if(mail.endsWith("gmail.com")){
+                    lblEmail.innerHTML=""
+                }else{
+                    lblEmail.innerHTML="Invalid Mail".fontcolor("gold")
+                }
+            }
+        }
+        function ApplyComment(){
+            var comment = document.getElementById("txtComment").value;
+            var lblcomment=document.getElementById("lblComment");
+            lblcomment.innerHTML=`${100-comment.length} charcter`.fontcolor("blue")
+        }
+
+    </script>
+</head>
+<body>
+    <dl>
+        <dt>Name</dt>
+        <dd><input type="text" id="txtName" onkeyup="ApplyName()" onblur="ApplyName()" class="form-control"></dd>
+        <dd id="lblName"></dd>
+        <dt>Gmail</dt>
+        <dd><input type="text" id="txtEmail" onkeyup="ApplyEmail()" onblur="ApplyEmail()" class="form-control"></dd>
+        <dd id="lblEmail"></dd> 
+        <dt>Comment</dt>
+        <dd><textarea class="form-control" id="txtComment" onkeyup="ApplyComment()" onblur="ApplyComment()" maxlength="100" rows="4" cols="40"></textarea></dd> 
+        <dd id="lblComment"></dd>  
+    </dl>
+    
+</body>
+</html>
