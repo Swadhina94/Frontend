@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+
+    <script>
+
+        var movies = ["AK-47", "RAMAYANA", "CULT", "JAILER-2"];
+
+        function bodyload() {
+
+            movies.map(function (movie) {
+
+
+
+                var option = document.createElement("option");
+
+                option.text = movie;
+
+                option.value = movie;
+
+                document.querySelector("select").appendChild(option);
+
+
+
+                var li = document.createElement("li");
+
+                li.innerHTML = movie;
+
+                document.querySelector("ol").appendChild(li);
+
+
+
+                var anchor = document.createElement("a");
+
+                anchor.innerHTML = movie;
+
+                anchor.href = `${movie}.html`;
+
+                document.querySelector("nav").appendChild(anchor);
+
+
+
+                var tr = document.createElement("tr");
+
+                var td = document.createElement("td");
+
+                td.innerHTML = movie;
+
+                tr.appendChild(td);
+
+                document.querySelector("tbody").appendChild(tr);
+
+
+
+
+
+            })
+
+        }
+
+    </script>
+
+    <style>
+        nav {
+
+            border: 1px solid black;
+
+            padding: 20px;
+
+            display: flex;
+
+            flex-direction: row;
+
+            justify-content: space-between;
+
+        }
+    </style>
+
+</head>
+
+<body onload="bodyload()">
+
+    <nav>
+
+
+
+    </nav>
+
+    <h2>Select Your Movie</h2>
+
+    <select>
+
+
+
+    </select>
+
+    <ol>
+
+
+
+    </ol>
+
+    <table border="1" width="200">
+
+        <thead>
+
+            <tr>
+
+                <th>Movie Name</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+
+
+        </tbody>
+
+    </table>
+
+</body>
+
+</html>
