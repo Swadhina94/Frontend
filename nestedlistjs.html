@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function bodyload(){
+            var m_list=document.createElement("ol");
+            m_list.type="1";
+            var language=document.createElement("li");
+            var framwork=document.createElement("li");
+
+            language.innerHTML="Programming Languages";
+            framwork.innerHTML="Frameworks";
+            m_list.appendChild(language);
+            m_list.appendChild(framwork);
+
+            var lan_list=document.createElement("ol");
+            lan_list.type="a";
+            var lan_topic1=document.createElement("li");
+            var lan_topic2=document.createElement("li");
+            var lan_topic3=document.createElement("li");
+
+            lan_topic1.innerHTML="Python";
+            lan_topic2.innerHTML="Java";
+            lan_topic3.innerHTML="JavaScript";
+
+            lan_list.appendChild(lan_topic1);
+            lan_list.appendChild(lan_topic2);
+            lan_list.appendChild(lan_topic3);
+
+            var fra_list=document.createElement("ol");
+            fra_list.type="i";
+            var fra_topic1=document.createElement("li");
+            var fra_topic2=document.createElement("li");
+            var fra_topic3=document.createElement("li");
+
+            fra_topic1.innerHTML="Django";
+            fra_topic2.innerHTML="React";
+            fra_topic3.innerHTML="Angular";
+
+            fra_list.appendChild(fra_topic1);
+            fra_list.appendChild(fra_topic2);
+            fra_list.appendChild(fra_topic3);
+
+            language.appendChild(lan_list);
+            framwork.appendChild(fra_list);
+            
+
+
+            document.body.appendChild(m_list);
+
+        }
+    </script>
+</head>
+<body onload="bodyload()">
+    
+</body>
+</html>
