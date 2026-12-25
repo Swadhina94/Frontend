@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function bodyload(){
+            var mainlist=document.createElement("ol");
+            mainlist.type="A"
+            var mainitem1=document.createElement("li");
+            var mainitem2=document.createElement("li");
+            var mainitem3=document.createElement("li");
+
+            mainitem1.innerHTML='Frontend';
+            mainitem2.innerHTML='Backend';
+            mainitem3.innerHTML='Databases';
+
+            mainlist.appendChild(mainitem1);
+            mainlist.appendChild(mainitem2);
+            mainlist.appendChild(mainitem3);
+
+            var submainlist1=document.createElement("ol");
+            submainlist1.type='i';
+            var submain1item1=document.createElement("li");
+            var submain1item2=document.createElement("li");
+            var submain1item3=document.createElement("li");
+
+            submain1item1.innerHTML='HTML';
+            submain1item2.innerHTML='CSS';
+            submain1item3.innerHTML='JavaScript'
+            submainlist1.appendChild(submain1item1);
+            submainlist1.appendChild(submain1item2);
+            submainlist1.appendChild(submain1item3);
+            
+            var submainlist2=document.createElement("ol");
+            submainlist2.type='i';
+            var submain2item1=document.createElement("li");
+            var submain2item2=document.createElement("li");
+            var submain2item3=document.createElement("li");
+
+            submain2item1.innerHTML='corepython';
+            submain2item2.innerHTML='Ad python';
+            submain2item3.innerHTML='Django'
+
+            submainlist2.appendChild(submain2item1);
+            submainlist2.appendChild(submain2item2);
+            submainlist2.appendChild(submain2item3);
+
+            mainitem1.appendChild(submainlist1);
+            mainitem2.appendChild(submainlist2)
+
+
+
+            document.body.appendChild(mainlist)
+        
+
+        }
+    </script>
+</head>
+<body onload="bodyload()">
+    
+</body>
+</html>
